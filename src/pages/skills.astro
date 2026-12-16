@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
+---
+<Layout title="Skills | Nagendran P" page="skills">
+<section class="page on" aria-label="Skills">
+  <div class="pagehead">
+    <p class="tag rise">Skills</p>
+    <h1 class="rise">Web, data and AI, in one toolkit</h1>
+  </div>
+  <div class="band">
+    <div class="skills">
+      <article class="sk rise"><h3>Backend</h3><ul><li>Laravel</li><li>PHP</li><li>Livewire</li><li>Python</li><li>FastAPI</li></ul></article>
+      <article class="sk rise"><h3>Frontend</h3><ul><li>React.js</li><li>Vue.js</li><li>Astro</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></article>
+      <article class="sk rise"><h3>AI and agents</h3><ul><li>LangGraph</li><li>RAG</li><li>FAISS</li><li>Tool calling</li><li>Prompt engineering</li><li>LM Studio</li><li>Gemma</li><li>Langflow</li><li>Model Context Protocol</li><li>YOLOv5</li></ul></article>
+      <article class="sk rise"><h3>Data and analytics</h3><ul><li>SQL (joins, CTEs, window functions, subqueries)</li><li>MySQL</li><li>Power BI (DAX, Power Query, data modelling)</li><li>Python (Pandas)</li><li>Excel</li><li>Data cleaning and validation</li><li>KPI and trend analysis</li></ul></article>
+      <article class="sk rise"><h3>Tools and platforms</h3><ul><li>Git</li><li>GitHub</li><li>REST APIs</li><li>AWS fundamentals</li><li>Linux</li><li>Kali Linux</li></ul></article>
+      <article class="sk rise"><h3>Concepts</h3><ul><li>MVC architecture</li><li>Relational data modelling</li><li>API integration</li><li>Task scheduling</li><li>Process automation</li></ul></article>
+    </div>
+  </div>
+  <div class="band tint">
+    <h2 class="h2 rise">Where I've used them</h2>
+    <ul class="uses"><li class="rise"><b>Laravel, React, Vue.js, Astro</b><span>Full-stack web apps at Uzhavarbumi Agro Products</span></li><li class="rise"><b>REST APIs, relational schemas</b><span>Moving data between frontends and Laravel services at work</span></li><li class="rise"><b>LangGraph, RAG, FAISS, tool calling</b><span>AgroAssist AI customer support agent</span></li><li class="rise"><b>MySQL, SQL CTEs and window functions, Power BI DAX</b><span>AgroAssist analytics and 3-page dashboard</span></li><li class="rise"><b>Langflow, MCP, LM Studio</b><span>Local LLM MCP server with evaluation</span></li><li class="rise"><b>Gemma, Laravel cron</b><span>AI-powered to-do app with smart reminders</span></li><li class="rise"><b>YOLOv5, computer vision</b><span>Tongue diagnosis model</span></li></ul>
+  </div>
+</section>
+</Layout>

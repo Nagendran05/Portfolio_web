@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro';
+const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
+---
+<Layout title="Experience | Nagendran P" page="experience">
+<section class="page on" aria-label="Experience">
+  <div class="pagehead">
+    <p class="tag rise">Experience</p>
+    <h1 class="rise">Building full-stack apps since June 2025</h1>
+  </div>
+  <div class="band">
+    <ol class="tl big-tl">
+      <li class="rise">
+        <span class="when">June 2025 – Present</span>
+        <h3>Junior Software Engineer</h3>
+        <p class="org">Uzhavarbumi Agro Products Pvt Ltd, Chengalpattu</p>
+        <ul class="ticks">
+          <li>Developed and maintained full-stack web applications using Laravel on the backend and React, Vue.js and Astro on the frontend.</li>
+          <li>Designed relational database schemas and delivered features end to end, from the data layer to the user interface.</li>
+          <li>Built and integrated RESTful APIs to move data between frontend interfaces and Laravel-based backend services.</li>
+          <li>Contributed to internal tooling and process automation, improving day-to-day team efficiency.</li>
+        </ul>
+        <ul class="tags"><li>Laravel</li><li>React</li><li>Vue.js</li><li>Astro</li><li>REST APIs</li><li>MySQL</li></ul>
+      </li>
+      <li class="rise">
+        <span class="when">2021 – 2025</span>
+        <h3>B.Tech, Information Technology</h3>
+        <p class="org">M.A.M College of Engineering and Technology, Trichy</p>
+        <p>Where I built my first deep learning project, a tongue diagnosis model with YOLOv5.</p>
+      </li>
+    </ol>
+  </div>
+  <div class="band tint">
+    <h2 class="h2 rise">How I deliver a feature</h2>
+    <ol class="steps">
+      <li class="rise"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/></svg></div><h3>Design the data</h3><p>Relational schemas for the feature, built for the queries it needs.</p></li>
+      <li class="rise"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3"/></svg></div><h3>Build the API</h3><p>RESTful endpoints in Laravel that move data to and from the frontend.</p></li>
+      <li class="rise"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/></svg></div><h3>Build the interface</h3><p>Screens in React, Vue.js or Astro, wired to the API.</p></li>
+      <li class="rise"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div><h3>Automate and maintain</h3><p>Scheduled tasks and internal tools that save the team time.</p></li>
+    </ol>
+  </div>
+
+  <div class="band">
+    <h2 class="h2 rise">Alongside my job</h2>
+    <div class="grid2">
+      <a class="card mini rise" href={url("/projects")}><span class="p-kind">Projects</span><h3>4 projects in AI, web and data</h3><p>An AI support agent with analytics, a local MCP server, an AI to-do app and a YOLOv5 vision model.</p><span class="go">See projects</span></a>
+      <a class="card mini rise" href={url("/about")}><span class="p-kind">Certifications</span><h3>AWS Certified Cloud Practitioner</h3><p>Earned through AWS Skill Builder, alongside a Kali Linux certification.</p><span class="go">About me</span></a>
+    </div>
+  </div>
+</section>
+</Layout>

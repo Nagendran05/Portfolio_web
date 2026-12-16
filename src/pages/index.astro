@@ -1,0 +1,96 @@
+---
+import Layout from '../layouts/Layout.astro';
+const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
+const code = "<span class=\"ln\" style=\"--l:0\"><span class=\"k\">const</span> <span class=\"v\">engineer</span> = {</span>\n<span class=\"ln\" style=\"--l:1\">  name: <span class=\"s\">\"Nagendran P\"</span>,</span>\n<span class=\"ln\" style=\"--l:2\">  role: <span class=\"s\">\"Junior Software Engineer\"</span>,</span>\n<span class=\"ln\" style=\"--l:3\">  backend: [<span class=\"s\">\"Laravel\"</span>, <span class=\"s\">\"Python\"</span>, <span class=\"s\">\"FastAPI\"</span>],</span>\n<span class=\"ln\" style=\"--l:4\">  frontend: [<span class=\"s\">\"React\"</span>, <span class=\"s\">\"Vue.js\"</span>, <span class=\"s\">\"Astro\"</span>],</span>\n<span class=\"ln\" style=\"--l:5\">  ai: [<span class=\"s\">\"LangGraph\"</span>, <span class=\"s\">\"RAG\"</span>, <span class=\"s\">\"MCP\"</span>],</span>\n<span class=\"ln\" style=\"--l:6\">  data: [<span class=\"s\">\"SQL\"</span>, <span class=\"s\">\"Power BI\"</span>],</span>\n<span class=\"ln\" style=\"--l:7\">  certified: <span class=\"s\">\"AWS Cloud Practitioner\"</span>,</span>\n<span class=\"ln\" style=\"--l:8\">};</span><span class=\"caret\"></span>";
+---
+<Layout title="Nagendran P | Software Engineer" page="home">
+<section class="page on" aria-label="Home">
+  <div class="hero">
+    <div class="hero-txt">
+      <p class="tag rise">Junior Software Engineer · Chengalpattu, Tamil Nadu</p>
+      <h1 class="rise">Nagendran P</h1>
+      <p class="lead rise">I build full-stack web applications with Laravel, React, Vue.js and Astro, and AI agents with LangGraph, RAG, tool calling, local LLMs and MCP.</p>
+      <div class="btns rise">
+        <a class="btn gold" href={url("/projects")}>View my projects</a>
+        <a class="btn line" href={url("/contact")}>Get in touch</a>
+      </div>
+      <ul class="facts rise">
+        <li><b>1.5 yrs</b><span>building full-stack apps</span></li>
+        <li><b>5+</b><span>AI, web and data projects</span></li>
+        <!-- <li><b>AWS</b><span>Certified Cloud Practitioner</span></li> -->
+      </ul>
+    </div>
+    <div class="hero-art">
+      <svg class="orbits" viewBox="0 0 600 600" aria-hidden="true">
+        <circle cx="300" cy="300" r="270"/><circle cx="300" cy="300" r="200"/><circle cx="300" cy="300" r="130"/>
+        <g class="spin"><circle class="dot" cx="300" cy="30" r="7"/><circle class="dot b" cx="570" cy="300" r="5"/></g>
+        <g class="spin rev"><circle class="dot" cx="300" cy="500" r="5"/><circle class="dot b" cx="100" cy="300" r="6"/></g>
+      </svg>
+      <div class="editor">
+        <div class="ed-bar"><i></i><i></i><i></i><span>engineer.js</span></div>
+        <pre class="code" aria-label="Code summary of my profile"><code set:html={code}></code></pre>
+      </div>
+      <div class="chip-float c1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg>AI Agents</div>
+      <div class="chip-float c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>Full-Stack Apps</div>
+    </div>
+  </div>
+
+
+  <div class="ticker" aria-label="Technologies I work with">
+    <ul class="tk"><li>Laravel</li><li>PHP</li><li>Livewire</li><li>Python</li><li>FastAPI</li><li>React.js</li><li>Vue.js</li><li>Astro</li><li>JavaScript</li><li>MySQL</li><li>SQL</li><li>Power BI</li><li>LangGraph</li><li>RAG</li><li>FAISS</li><li>MCP</li><li>LM Studio</li><li>Langflow</li><li>YOLOv5</li><li>Git</li><li>AWS</li></ul><ul class="tk" aria-hidden="true"><li>Laravel</li><li>PHP</li><li>Livewire</li><li>Python</li><li>FastAPI</li><li>React.js</li><li>Vue.js</li><li>Astro</li><li>JavaScript</li><li>MySQL</li><li>SQL</li><li>Power BI</li><li>LangGraph</li><li>RAG</li><li>FAISS</li><li>MCP</li><li>LM Studio</li><li>Langflow</li><li>YOLOv5</li><li>Git</li><li>AWS</li></ul>
+  </div>
+  <div class="band">
+    <h2 class="h2 rise">What I build</h2>
+    <div class="grid3">
+      <article class="card rise">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></div>
+        <h3>Full-stack web apps</h3>
+        <p>Laravel and Livewire backends with React, Vue.js and Astro frontends, delivered end to end from the database schema to the interface.</p>
+      </article>
+      <article class="card rise">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7.5l3 8M16 7.5l-3 8M8.5 6h7"/></svg></div>
+        <h3>AI agents</h3>
+        <p>Agents built with LangGraph, RAG over documents, tool calling and local LLMs in LM Studio, plus MCP servers that AI clients can call.</p>
+      </article>
+      <article class="card rise">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <h3>Data and dashboards</h3>
+        <p>Relational data models, SQL with joins, CTEs and window functions, and Power BI dashboards with DAX measures for KPIs and trends.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="band feature">
+    <div class="feat-in rise">
+      <p class="tag">Featured project</p>
+      <h2 class="h2">AgroAssist, an AI customer support agent and analytics platform</h2>
+      <p>An AI support agent on a local LLM that checks order status, handles refund requests, answers from product guides with RAG and escalates to human agents, backed by a MySQL data model and a 3-page Power BI dashboard.</p>
+      <ul class="feat-n">
+        <li><b>~5K</b><span>orders in the simulated dataset</span></li>
+        <li><b>15</b><span>SQL analyses with CTEs and window functions</span></li>
+        <li><b>3</b><span>Power BI dashboard pages</span></li>
+      </ul>
+      <a class="btn gold" href={url("/projects")}>See all projects</a>
+    </div>
+  </div>
+
+  <div class="band">
+    <h2 class="h2 rise">More of my projects</h2>
+    <div class="grid3">
+      <a class="card mini rise" href={url("/projects")}><span class="p-kind">AI tooling</span><h3>Local LLM MCP server with evaluation</h3><p>An MCP server in Langflow on a local LLM, with a Python suite that scores accuracy, tool-call success and latency.</p><span class="go">View project</span></a>
+      <a class="card mini rise" href={url("/projects")}><span class="p-kind">Web app · AI</span><h3>AI-powered to-do app</h3><p>Context-aware reminders from a local Gemma model, emailed automatically by a Laravel cron scheduler.</p><span class="go">View project</span></a>
+      <a class="card mini rise" href={url("/projects")}><span class="p-kind">Computer vision</span><h3>Tongue diagnosis using YOLOv5</h3><p>A deep learning model that finds the tongue region in images to support diagnosis.</p><span class="go">View project</span></a>
+    </div>
+  </div>
+
+  <div class="band cta">
+    <div class="cta-in rise">
+      <div>
+        <h2 class="h2">Hiring a Software Engineer?</h2>
+        <p>I build with Laravel, Python, React and Vue.js, and I work with SQL, Power BI and AI agents. I'd be glad to hear about your team.</p>
+      </div>
+      <div class="btns"><a class="btn gold" href={url("/contact")}>Contact me</a><a class="btn line" href={url("/experience")}>See my experience</a></div>
+    </div>
+  </div>
+</section>
+</Layout>

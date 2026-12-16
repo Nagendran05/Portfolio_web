@@ -1,0 +1,65 @@
+---
+import Layout from '../layouts/Layout.astro';
+const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
+---
+<Layout title="Projects | Nagendran P" page="projects">
+<section class="page on" aria-label="Projects">
+  <div class="pagehead">
+    <p class="tag rise">Projects</p>
+    <h1 class="rise">AI agents, web apps and data work</h1>
+  </div>
+  <div class="band">
+    <div class="filters rise" role="group" aria-label="Filter projects">
+      <button type="button" class="f on" data-f="all" aria-pressed="true">All</button>
+      <button type="button" class="f" data-f="ai" aria-pressed="false">AI agents</button>
+      <button type="button" class="f" data-f="web" aria-pressed="false">Web</button>
+      <button type="button" class="f" data-f="data" aria-pressed="false">Data</button>
+      <button type="button" class="f" data-f="cv" aria-pressed="false">Computer vision</button>
+    </div>
+    <div class="projects">
+      <article class="proj wide rise" data-cat="ai data">
+        <div class="p-top"><span class="p-kind">AI agent · Analytics</span></div>
+        <h3>AgroAssist, AI customer support agent and analytics platform</h3>
+        <ul class="ticks">
+          <li>Built an AI customer support agent with LangGraph and a local LLM, using tool calling for order-status and refund requests, RAG over product guides, and escalation to human agents through support tickets.</li>
+          <li>Designed a MySQL data model for orders, refunds and support conversations on a simulated 12-month dataset (~5K orders, ~2K chats), validated with SQL checks for duplicates, missing values and inconsistent records.</li>
+          <li>Wrote 15 SQL analyses with CTEs and window functions and built a 3-page Power BI dashboard with DAX measures for revenue, MoM growth, refund rate and containment rate.</li>
+          <li>Linked refund rates to complaint volume to surface high-issue products, and evaluated the agent for task success and hallucination.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works"><li>Customer chat</li><li>LangGraph agent on a local LLM</li><li>Order status and refund tools</li><li>RAG over product guides</li><li>Support ticket when needed</li><li>MySQL</li><li>Power BI dashboard</li></ol>
+        <ul class="tags"><li>Python</li><li>LangGraph</li><li>LM Studio</li><li>RAG / FAISS</li><li>MCP</li><li>FastAPI</li><li>MySQL</li><li>Power BI</li></ul>
+      </article>
+      <article class="proj rise" data-cat="ai">
+        <div class="p-top"><span class="p-kind">AI tooling</span></div>
+        <h3>Local LLM MCP server with evaluation</h3>
+        <ul class="ticks">
+          <li>Created an MCP server in Langflow with a locally hosted LLM, exposed as tools that AI clients can call without cloud APIs.</li>
+          <li>Built a Python evaluation suite that runs a fixed test set through the MCP tools and scores answer accuracy, tool-call success and latency to compare local models.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works"><li>Fixed test set</li><li>MCP tools in Langflow</li><li>Local LLM</li><li>Scores for accuracy, tool calls and latency</li></ol>
+        <ul class="tags"><li>Python</li><li>Langflow</li><li>MCP</li><li>LM Studio</li></ul>
+      </article>
+      <article class="proj rise" data-cat="web ai">
+        <div class="p-top"><span class="p-kind">Web app · AI</span></div>
+        <h3>AI-powered to-do app with smart reminders</h3>
+        <ul class="ticks">
+          <li>Built a to-do app that uses a locally hosted Gemma model in LM Studio for context-aware reminders.</li>
+          <li>Added a Laravel cron scheduler that emails reminders automatically.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works"><li>Your tasks</li><li>Gemma in LM Studio</li><li>Laravel cron scheduler</li><li>Email reminder</li></ol>
+        <ul class="tags"><li>Laravel</li><li>Python</li><li>LM Studio</li><li>Gemma</li><li>Cron</li></ul>
+      </article>
+      <article class="proj rise" data-cat="cv">
+        <div class="p-top"><span class="p-kind">Computer vision</span></div>
+        <h3>Tongue diagnosis using YOLOv5</h3>
+        <ul class="ticks">
+          <li>Built a deep learning model that detects the tongue region in images with YOLOv5 to support diagnosis.</li>
+        </ul>
+        <ol class="flow" aria-label="How it works"><li>Image</li><li>YOLOv5 model</li><li>Tongue region detected</li></ol>
+        <ul class="tags"><li>Python</li><li>YOLOv5</li><li>Computer vision</li><li>PyCharm</li></ul>
+      </article>
+    </div>
+    <p class="more rise">More of my code is on <a href="https://github.com/Nagendran05" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
+</section>
+</Layout>
