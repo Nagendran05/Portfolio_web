@@ -1,10 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import OrbitIcons from '../components/OrbitIcons.astro';
 const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
 ---
 <Layout title="Skills | Nagendran P" page="skills">
 <section class="page on" aria-label="Skills">
   <div class="pagehead">
+    <OrbitIcons />
     <p class="tag rise">Skills</p>
     <h1 class="rise">Web, data and AI, in one toolkit</h1>
   </div>
