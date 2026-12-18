@@ -1,6 +1,7 @@
 ---
 import { ClientRouter } from 'astro:transitions';
 import '../styles/global.css';
+import '../styles/bot.css';
 
 interface Props {
   title: string;
@@ -93,9 +94,19 @@ const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
   <p class="foot-c"><a class="text-decoration:none" href="https://www.linkedin.com/in/nagendran-p-19b6a9321/" >© {new Date().getFullYear()} Nagendran P</a></p>
 </footer>
 
+<div id="np-bot-mount" transition:persist="np-bot"></div>
+
 <script>
   import { initSite } from '../scripts/site';
   initSite();
+</script>
+<script>
+  import { initBot } from '../scripts/bot.module.js';
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  initBot({
+    mount: document.getElementById('np-bot-mount'),
+    href: (p: string) => base + (p === 'home' ? '/' : '/' + p),
+  });
 </script>
 </body>
 </html>
