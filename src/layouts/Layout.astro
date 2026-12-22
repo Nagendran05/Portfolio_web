@@ -106,6 +106,9 @@ const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
   initBot({
     mount: document.getElementById('np-bot-mount'),
     href: (p: string) => base + (p === 'home' ? '/' : '/' + p),
+    groqUrl: import.meta.env.PUBLIC_GROQ_PROXY_URL,
+    groqKey: import.meta.env.PUBLIC_GROQ_API_KEY,
+    groqModel: import.meta.env.PUBLIC_GROQ_MODEL,
   });
 </script>
 </body>
