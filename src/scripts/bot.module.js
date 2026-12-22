@@ -134,7 +134,7 @@ function initBot(opts) {
     ['frontend', /front-?end|react|vue|astro|html|css|javascript|\bjs\b|ui\b/],
     ['skills', /skill|tech|stack|tools?|languages?|know|good at|expert/],
     ['about', /about|who is|tell me|nagendran|himself|summary|introduce|yaar/],
-    ['hi', /^(h+i+|h+e+l+o+|hl+o+|he+y+|ha+i+|va+na+k+a+m+|vanakam+|namaste|yo|sup|gm|g(oo|u)?d\s*(morning|mrng|afternoon|evening|eve|night|day)s?|morning|evening)\b/]
+    ['hi', /^(h+i+|h+e+l+o+|hl+o+|he+y+|ha+i+|va*n+a*k+a*m+|namaste|yo|sup|gm|g(oo|u)?d\s*(morning|mrng|afternoon|evening|eve|night|day)s?|morning|evening)\b/]
   ];
   // small talk is answered whatever the wording
   const SMALL_TALK = new Set(['thanks', 'bye', 'howru', 'me', 'hi']);
@@ -157,6 +157,8 @@ function initBot(opts) {
   const answer = q => localAnswer(q) || A.fallback();
 
   /* ---- Groq fallback: only for questions the local answers don't cover ---- */
+  // tolerate a proxy URL saved without its scheme (e.g. "name.workers.dev"), which fetch would treat as a path on this site
+  if (opts.groqUrl) opts.groqUrl = opts.groqUrl.trim().replace(/\/+$/, '').replace(/^(?!https?:\/\/)/, 'https://');
   const GROQ_URL = opts.groqUrl || 'https://api.groq.com/openai/v1/chat/completions';
   const GROQ_MODEL = opts.groqModel || 'openai/gpt-oss-120b';
   const SYSTEM = `You are Kutty, a small friendly robot assistant on the portfolio website of Nagendran P.
